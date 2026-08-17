@@ -1,0 +1,58 @@
+{
+  "name": "whodoicallfor-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that routes a home emergency described in plain words to the right trade: who to call, in what order, first steps, and sourced cost data.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "home-services",
+    "emergency",
+    "plumber",
+    "hvac",
+    "electrician",
+    "claude",
+    "llm"
+  ],
+  "license": "MIT",
+  "author": "Daniel Widmonte",
+  "homepage": "https://whodoicallfor.com/for-agents/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/woodydaniel/whodoicallfor-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/woodydaniel/whodoicallfor-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "whodoicallfor-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
