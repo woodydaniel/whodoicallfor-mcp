@@ -1,5 +1,7 @@
 # whodoicallfor-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-woodydaniel-whodoicallfor-mcp-8bfb4940/badge.svg)](https://www.tensorblock.co/mcp/servers/github-woodydaniel-whodoicallfor-mcp-8bfb4940)
+
 A free [Model Context Protocol](https://modelcontextprotocol.io) server that routes US home, car, and civic emergencies to the right responder. Describe the problem in plain words and it returns who to call, in what order, what to do first, what not to call each responder for, and typical costs with dated sources. It wraps the public JSON API of [whodoicallfor.com](https://whodoicallfor.com/), needs no account, no API key, and no configuration, and is documented for agents at [whodoicallfor.com/for-agents/](https://whodoicallfor.com/for-agents/). A hosted instance is live at [https://whodoicallfor.com/api/mcp/](https://whodoicallfor.com/api/mcp/) if you would rather not run anything.
 
 ## The problem it solves
